@@ -99,7 +99,7 @@ sales-analysis/
   - Top 5 Customers
   - Monthly Sales trend
 
-![Sales Analysis Dashboard](images/dashboard.png)
+![Sales Analysis Dashboard](images/Screenshot 2025-08-04 182708.png)
 
 ---
 <h2><a class="anchor" id="how-to-run-this-project"></a>How to Run This Project</h2>
